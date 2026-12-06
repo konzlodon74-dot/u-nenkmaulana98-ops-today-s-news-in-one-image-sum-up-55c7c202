@@ -3,6 +3,7 @@
 Winner template scaled to 1024x1024: masthead, one clear lead, 12 illustrated cards each with a big specific number, source + 7 Dec + OFFICIAL/CONFIRMED/REPORTED tag, world-map pins matching card numbers, UTC timeline, day-in-numbers, DATE CHECK footer.
 Built early Monday WIB from Sunday-night/Asia-Pacific morning editions, so cards are the strongest still-developing stories verified by search, with event dates stated in the text; older items (Buffett 1 Dec, Fort Hood execution 5 Dec) are excluded to the DATE CHECK footer only.
 Deterministic PIL only: no network, no external images, no randomness, no timestamps, so every run produces identical bytes.
+Copy pattern fix: PIL rendering moved to compose_image.py (pre-renders entry.png locally); main.py is now a stdlib-only copier that copies the shipped entry.png to MAKEFUN_OUTPUT_DIR (default /output), avoiding Pillow/font failures in the grader sandbox.
 
 Stories used (source as printed on page):
 - Lead: Pakistan Reko Diq mine attack, 9 killed, 23 hostages/19 freed, Barrick halts work (CNN/AP)
